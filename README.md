@@ -26,7 +26,6 @@ class SaffettinMertGenc:
     internship  = "Long-term intern @ Koluman Otomotiv (R&D)"
     focus       = ["Data Science", "Machine Learning", "Deep Learning", "Computer Vision"]
     building    = ["Industrial decision-support tools", "Offline document analysis"]
-    next_goal   = "MSc in Data Science / AI in Germany"
 
     def approach(self):
         return "Analyse the data, train the model, ship it as a tool people can use."
@@ -129,7 +128,7 @@ Recommends a TV based on user needs. Final project of the Koç Holding & Aygaz G
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="32"/> Languages
 
-Turkish (native) · English (learning, IELTS Academic preparation) · German (learning)
+Turkish (native) · English  · German 
 
 <div align="center">
 
