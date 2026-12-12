@@ -94,7 +94,7 @@ Recommends a TV based on user needs. Final project of the Koç Holding & Aygaz G
 
 **Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,qt,opencv,html,css,js,bootstrap,git,github&theme=dark" alt="Languages and frameworks"/>
+<img src="https://skillicons.dev/icons?i=python,java,pytorch,tensorflow,sklearn,fastapi,qt,opencv,html,css,js,bootstrap,sqlite,mysql,git,github,vscode&theme=dark" alt="Languages and frameworks"/>
 
 **Data science libraries**
 
@@ -106,6 +106,7 @@ Recommends a TV based on user needs. Final project of the Koç Holding & Aygaz G
 <img src="https://img.shields.io/badge/XGBoost-1A73E8?style=flat-square"/>
 <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 
 **Apps & tooling**
 
