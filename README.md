@@ -132,10 +132,9 @@ Recommends a TV from the user's needs, with prompts that steer generative AI sug
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=smertgenc&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=A78BFA" height="165" alt="Streak"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smertgenc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&langs_count=6" height="165" alt="Top languages"/>
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=smertgenc&bg_color=0B1020&color=A78BFA&line=22D3EE&point=F472B6&area=true&area_color=22D3EE&hide_border=true&custom_title=Training%20log%20%C2%B7%20contributions" width="100%" alt="Contribution graph"/>
+<img src="./assets/heatmap.svg" width="100%" alt="Contribution heatmap"/>
 
 </div>
 
