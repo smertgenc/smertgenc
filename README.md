@@ -18,7 +18,6 @@ me = Profile(
     degree     = "BSc Management Information Systems · Necmettin Erbakan Univ. (2027)",
     internship = "Long-term intern @ Koluman Otomotiv R&D",
     focus      = ["Data Science", "Machine Learning", "Deep Learning", "Computer Vision"],
-    next_epoch = "MSc in Data Science / AI · Germany",
 )
 me.summary()
 ```
@@ -148,7 +147,7 @@ Recommends a TV from the user's needs, with prompts that steer generative AI sug
 | 2024 | GenAI Camp: Prompt Engineering | Koç Holding & Aygaz W-Energy |
 | 2024 | Data & AI Class | İş Bankası ProSchool |
 
-<sub>🗣️ Languages: Turkish (native) · English (IELTS Academic prep) · German (learning)</sub>
+<sub>🗣️ Languages: Turkish (native) · English · German </sub>
 
 <div align="center">
 
