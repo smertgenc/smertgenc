@@ -92,23 +92,29 @@ Recommends a TV based on user needs. Final project of the Koç Holding & Aygaz G
 
 <div align="center">
 
-**Languages & ML**
+**Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=python,java,r,pytorch,tensorflow,sklearn&theme=dark" alt="Languages and ML"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,qt,opencv,html,css,js,bootstrap,git,github&theme=dark" alt="Languages and frameworks"/>
 
-**Apps, data & tools**
-
-<img src="https://skillicons.dev/icons?i=fastapi,html,css,js,bootstrap,sqlite,mysql,aws,docker,git,github,vscode,postman&theme=dark" alt="Apps and tools"/>
+**Data science libraries**
 
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/seaborn-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-1A73E8?style=flat-square"/>
 <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+
+**Apps & tooling**
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Altair-1F77B4?style=flat-square"/>
+<img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyMuPDF-B8322A?style=flat-square"/>
+<img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square"/>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
 
 </div>
 
