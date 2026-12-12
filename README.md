@@ -5,7 +5,6 @@
 <a href="https://www.linkedin.com/in/saffettin-mert-gen%C3%A7-a32b41289"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
 <a href="https://www.kaggle.com/mertgencc"><img src="https://img.shields.io/badge/Kaggle-0B1020?style=for-the-badge&logo=kaggle&logoColor=22D3EE" alt="Kaggle"/></a>
 <a href="mailto:smertgnc@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=smertgenc&style=for-the-badge&color=0B1020&label=VISITORS" alt="Visitors"/>
 
 </div>
 
